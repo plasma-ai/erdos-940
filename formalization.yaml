@@ -11,10 +11,10 @@ project:
     case formalizes Beyer de Ryke. The density-zero question remains open for
     every r ≥ 3, and the infinitude question for every r ≥ 5.
   authors:
-    - "Jacob Parish"
+    - "Plasma AI"
   license: "Apache-2.0"
   responsible_maintainers:
-    - "Jacob Parish"
+    - "Plasma AI"
 
 classification:
   arxiv: ["math.NT"]
